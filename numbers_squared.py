@@ -1,4 +1,7 @@
+"""Print a square with numbers diagonally (up and down)"""
+
 def pretty_print(head_list):
+    """Pretty print the lists"""
     for row in head_list:
         print(" ".join(f"{num:02}" for num in row))
 
